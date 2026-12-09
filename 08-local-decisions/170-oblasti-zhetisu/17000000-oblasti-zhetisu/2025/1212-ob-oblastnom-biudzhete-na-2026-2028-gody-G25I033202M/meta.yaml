@@ -45,17 +45,24 @@ versions:
   cause:
     code: '230674'
     key: G26I042267M
+- date: 2026-12-09
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '233641'
+    key: G26I000028M
 version_date:
-  kaz: 2026-09-28
-  rus: 2026-09-28
+  kaz: 2026-12-09
+  rus: 2026-12-09
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/219279/kaz/28.09.2026
-  rus: https://zan.gov.kz/client/#!/doc/219279/rus/28.09.2026
+  kaz: https://zan.gov.kz/client/#!/doc/219279/kaz/09.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/219279/rus/09.12.2026
 caused_by:
-  code: '230674'
-  key: G26I042267M
-  requisite: Решение маслихата области Жетісу от 28 сентября 2026 года № 42-267
+  code: '233641'
+  key: G26I000028M
+  requisite: Решение маслихата области Жетісу от 9 декабря 2026 года № 2-8
   title:
     rus: О внесении изменений в решение маслихата области Жетісу от 12 декабря 2025 года № 33-202 «Об областном бюджете на 2026-2028 годы»
     kaz: Жетісу облыстық мәслихатының 2025 жылғы 12 желтоқсандағы № 33-202 «2026-2028 жылдарға арналған облыстық бюджет туралы» шешіміне өзгерістер енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/230674/rus
+  link: https://zan.gov.kz/client/#!/doc/233641/rus
