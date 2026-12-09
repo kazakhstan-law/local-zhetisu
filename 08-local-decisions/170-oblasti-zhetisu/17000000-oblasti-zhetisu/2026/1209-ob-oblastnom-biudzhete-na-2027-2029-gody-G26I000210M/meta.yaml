@@ -1,0 +1,25 @@
+key: G26I000210M
+akn: /akn/kz/act/2026-12-09/G26I000210M
+act_code: '233643'
+requisite: Решение маслихата области Жетісу от 9 декабря 2026 года № 2-10
+title:
+  rus: Об областном бюджете на 2027-2029 годы
+  kaz: 2027-2029 жылдарға арналған облыстық бюджеті туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-09
+in_force_from: 2027-01-01
+approved_by:
+- '170000000002'
+versions:
+- date: 2026-12-09
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-09
+  rus: 2026-12-09
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/233643/kaz/09.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/233643/rus/09.12.2026
