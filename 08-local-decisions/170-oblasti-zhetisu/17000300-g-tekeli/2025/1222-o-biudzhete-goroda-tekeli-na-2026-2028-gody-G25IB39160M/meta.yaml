@@ -31,17 +31,24 @@ versions:
   cause:
     code: '231751'
     key: G26IB51204M
+- date: 2026-12-10
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '233137'
+    key: G26IB00027M
 version_date:
-  kaz: 2026-09-28
-  rus: 2026-09-28
+  kaz: 2026-12-10
+  rus: 2026-12-10
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/220315/kaz/28.09.2026
-  rus: https://zan.gov.kz/client/#!/doc/220315/rus/28.09.2026
+  kaz: https://zan.gov.kz/client/#!/doc/220315/kaz/10.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/220315/rus/10.12.2026
 caused_by:
-  code: '231751'
-  key: G26IB51204M
-  requisite: Решение маслихата города Текели области Жетісу от 28 сентября 2026 года № 51-204
+  code: '233137'
+  key: G26IB00027M
+  requisite: Решение маслихата города Текели области Жетісу от 10 декабря 2026 года № 2-7
   title:
     rus: О внесении изменений в решение Текелийского городского маслихата от 22 декабря 2025 года № 39-160 «О бюджете города Текели на 2026-2028 годы»
     kaz: Текелі қалалық мәслихатының 2025 жылғы 22 желтоқсандағы «Текелі қаласының 2026-2028 жылдарға арналған бюджеті туралы» № 39-160 шешіміне өзгерістер енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/231751/rus
+  link: https://zan.gov.kz/client/#!/doc/233137/rus
