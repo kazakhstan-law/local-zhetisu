@@ -8,21 +8,21 @@
 
 1. 2026-2028 жылдарға арналған аудандық бюджеті тиісінше осы шешімнің 1, 2 және 3-қосымшаларына сәйкес, оның ішінде 2026 жылға келесі көлемдерде бекітілсін:
 
-   1) кірістер 7 645 366 мың теңге, оның ішінде:
+   1) кірістер 7 699 896 мың теңге, оның ішінде:
 
       салықтық түсімдер 1 525 353 мың теңге;
 
-      салықтық емес түсімдер 91 696 мың теңге;
+      салықтық емес түсімдер 109 002 мың теңге;
 
       негізгі капиталды сатудан түсетін түсімдер 1 684 427 мың теңге;
 
-      трансферттер түсімі 4 343 890 мың теңге;
+      трансферттер түсімі 4 381 114 мың теңге;
 
-   2) шығындар 8 094 035 мың теңге;
+   2) шығындар 8 148 565 мың теңге;
 
-   3) таза бюджеттік кредиттеу 301 585 мың теңге, оның ішінде:
+   3) таза бюджеттік кредиттеу 295 138 мың теңге, оның ішінде:
 
-      бюджеттік кредиттер 434 632 мың теңге;
+      бюджеттік кредиттер 428 175 мың теңге;
 
       бюджеттік кредиттерді өтеу 133 037 мың теңге;
 
@@ -32,17 +32,17 @@
 
       мемлекеттің қаржы активтерін сатудан түсетін түсімдер 0 теңге;
 
-   5) бюджет тапшылығы (профициті) (-) 750 254 мың теңге;
+   5) бюджет тапшылығы (профициті) (-) 743 807 мың теңге;
 
-   6) бюджет тапшылығын қаржыландыру (профицитін пайдалану) 750 254 мың теңге, оның ішінде:
+   6) бюджет тапшылығын қаржыландыру (профицитін пайдалану) 743 807 мың теңге, оның ішінде:
 
-      қарыздар түсімі 2 272 749 мың теңге;
+      қарыздар түсімі 2 266 302 мың теңге;
 
       қарыздарды өтеу 1 747 365 мың теңге;
 
       бюджет қаражатының пайдаланылатын қалдықтары 224 870 мың теңге.
 
-      > *Ескерту. 1-тармақ жаңа редакцияда - Жетісу облысы Көксу аудандық мәслихатының 20.04.2026 № 54-217 (01.01.2026 бастап қолданысқа енгізіледі); 28.09.2026 № 61-250 (01.01.2026 бастап қолданысқа енгізіледі) шешімдерімен.*
+      > *Ескерту. 1-тармақ жаңа редакцияда - Жетісу облысы Көксу аудандық мәслихатының 20.04.2026 № 54-217 (01.01.2026 бастап қолданысқа енгізіледі); 28.09.2026 № 61-250 (01.01.2026 бастап қолданысқа енгізіледі); 14.12.2026 № 2-5 (01.01.2026 бастап қолданысқа енгізіледі) шешімдерімен.*
 
 <a id="para_2"></a>
 
@@ -148,11 +148,11 @@
 
 # 2026 жылға арналған аудандық бюджет
 
-> *Ескерту. 1-қосымша жаңа редакцияда - Жетісу облысы Көксу аудандық мәслихатының 20.04.2026 № 54-217(01.01.2026 бастап қолданысқа енгізіледі); 28.09.2026 № 61-250 (01.01.2026 бастап қолданысқа енгізіледі) шешімдерімен.*
+> *Ескерту. 1-қосымша жаңа редакцияда - Жетісу облысы Көксу аудандық мәслихатының 20.04.2026 № 54-217 (01.01.2026 бастап қолданысқа енгізіледі); 28.09.2026 № 61-250 (01.01.2026 бастап қолданысқа енгізіледі); 14.12.2026 № 2-5 (01.01.2026 бастап қолданысқа енгізіледі) шешімдерімен.*
 
 <table>
 <tr>
-<td colspan="4" rowspan="3">
+<td colspan="13" rowspan="3">
 Санаты
 Сыныбы
 Кішi сыныбы
@@ -167,142 +167,142 @@
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td></td>
-<td>Атауы</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
+<td colspan="6">Атауы</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td></td>
-<td>І. Кірістер</td>
-<td>7 645 366</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
+<td colspan="6">І. Кірістер</td>
+<td>7 699 896</td>
 </tr>
 <tr>
 <td>1</td>
-<td></td>
-<td></td>
-<td>Салықтық түсімдер</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
+<td colspan="6">Салықтық түсімдер</td>
 <td>1 525 353</td>
 </tr>
 <tr>
 <td></td>
-<td>01</td>
-<td></td>
-<td>Табыс салығы</td>
-<td>1 145 210</td>
+<td colspan="3">01</td>
+<td colspan="3"></td>
+<td colspan="6">Табыс салығы</td>
+<td>1 147 210</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>1</td>
-<td>Корпоративтік табыс салығы</td>
-<td>272 000</td>
+<td colspan="3"></td>
+<td colspan="3">1</td>
+<td colspan="6">Корпоративтік табыс салығы</td>
+<td>274 000</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>2</td>
-<td>Жеке табыс салығы</td>
+<td colspan="3"></td>
+<td colspan="3">2</td>
+<td colspan="6">Жеке табыс салығы</td>
 <td>873 210</td>
 </tr>
 <tr>
 <td></td>
-<td>04</td>
-<td></td>
-<td>Меншікке салынатын салықтар</td>
+<td colspan="3">04</td>
+<td colspan="3"></td>
+<td colspan="6">Меншікке салынатын салықтар</td>
 <td>315 224</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>1</td>
-<td>Мүлікке салынатын салықтар</td>
+<td colspan="3"></td>
+<td colspan="3">1</td>
+<td colspan="6">Мүлікке салынатын салықтар</td>
 <td>315 224</td>
 </tr>
 <tr>
 <td></td>
-<td>05</td>
-<td></td>
-<td>Тауарларға, жұмыстарға және көрсетілетін қызметтерге салынатын ішкі салықтар</td>
-<td>7 427</td>
+<td colspan="3">05</td>
+<td colspan="3"></td>
+<td colspan="6">Тауарларға, жұмыстарға және көрсетілетін қызметтерге салынатын ішкі салықтар</td>
+<td>7 127</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>2</td>
-<td>Акциздер</td>
-<td>5 300</td>
+<td colspan="3"></td>
+<td colspan="3">2</td>
+<td colspan="6">Акциздер</td>
+<td>5 000</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>4</td>
-<td>Кәсiпкерлiк және кәсiби қызметтi жүргiзгенi үшiн алынатын алымдар</td>
+<td colspan="3"></td>
+<td colspan="3">4</td>
+<td colspan="6">Кәсiпкерлiк және кәсiби қызметтi жүргiзгенi үшiн алынатын алымдар</td>
 <td>2 127</td>
 </tr>
 <tr>
 <td></td>
-<td>08</td>
-<td></td>
-<td>Заңдық маңызы бар әрекеттерді жасағаны және (немесе) оған уәкілеттігі бар мемлекеттік органдар немесе лауазымды адамдар құжаттар бергені үшін алынатын міндетті төлемдер</td>
-<td>57 492</td>
+<td colspan="3">08</td>
+<td colspan="3"></td>
+<td colspan="6">Заңдық маңызы бар әрекеттерді жасағаны және (немесе) оған уәкілеттігі бар мемлекеттік органдар немесе лауазымды адамдар құжаттар бергені үшін алынатын міндетті төлемдер</td>
+<td>55 792</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>1</td>
-<td>Мемлекеттік баж</td>
-<td>57 492</td>
+<td colspan="3"></td>
+<td colspan="3">1</td>
+<td colspan="6">Мемлекеттік баж</td>
+<td>55 792</td>
 </tr>
 <tr>
 <td>2</td>
-<td></td>
-<td></td>
-<td>Салықтық емес түсiмдер</td>
-<td>91 696</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
+<td colspan="6">Салықтық емес түсiмдер</td>
+<td>109 002</td>
 </tr>
 <tr>
 <td></td>
-<td>01</td>
-<td></td>
-<td>Мемлекеттік меншiктен түсетiн кірістер</td>
+<td colspan="3">01</td>
+<td colspan="3"></td>
+<td colspan="6">Мемлекеттік меншiктен түсетiн кірістер</td>
 <td>27 468</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>5</td>
-<td>Мемлекет меншігіндегі мүлікті жалға беруден түсетін кірістер</td>
+<td colspan="3"></td>
+<td colspan="3">5</td>
+<td colspan="6">Мемлекет меншігіндегі мүлікті жалға беруден түсетін кірістер</td>
 <td>22 814</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>7</td>
-<td>Мемлекеттік бюджеттен берілген кредиттер бойынша сыйақылар</td>
+<td colspan="3"></td>
+<td colspan="3">7</td>
+<td colspan="6">Мемлекеттік бюджеттен берілген кредиттер бойынша сыйақылар</td>
 <td>4 654</td>
 </tr>
 <tr>
 <td></td>
-<td>03</td>
-<td></td>
-<td>Мемлекеттік бюджеттен қаржыландырылатын мемлекеттік мекемелер ұйымдастыратын мемлекеттік сатып алуды өткізуден түсетін ақша түсімдері</td>
+<td colspan="3">03</td>
+<td colspan="3"></td>
+<td colspan="6">Мемлекеттік бюджеттен қаржыландырылатын мемлекеттік мекемелер ұйымдастыратын мемлекеттік сатып алуды өткізуден түсетін ақша түсімдері</td>
 <td>187</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>1</td>
-<td>Мемлекеттік бюджеттен қаржыландырылатын мемлекеттік мекемелер ұйымдастыратын мемлекеттік сатып алуды өткізуден түсетін ақша түсімдері</td>
+<td colspan="3"></td>
+<td colspan="3">1</td>
+<td colspan="6">Мемлекеттік бюджеттен қаржыландырылатын мемлекеттік мекемелер ұйымдастыратын мемлекеттік сатып алуды өткізуден түсетін ақша түсімдері</td>
 <td>187</td>
 </tr>
 <tr>
 <td></td>
-<td>04</td>
-<td></td>
-<td>
+<td colspan="3">04</td>
+<td colspan="3"></td>
+<td colspan="6">
 Мемлекеттік бюджеттен қаржыландырылатын, сондай-ақ
 Қазақстан Республикасы Ұлттық Банкінің бюджетінен (шығыстар сметасынан) ұсталатын және қаржыландырылаты н мемлекеттік мекемелер салатын айыппұлдар, өсімпұлдар, санкциялар, өндіріп алулар
 </td>
@@ -310,1109 +310,1083 @@
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>1</td>
-<td>
-Мұнай секторы ұйымдарынан түсетін, бюджеттен
-тыс қорға түсетін түсімдерді қоспағанда, мемлекеттік
-бюджеттен қаржыландырылатын, сондай-ақ Қазақстан
-Республикасы Ұлттық Банкінің бюджетінен (шығыстар
-сметасынан) ұсталатын және қаржыландырылаты
-н мемлекеттік мекемелер салатын айыппұлдар, өсімпұлдар, санкциялар, өндіріп алулар
-</td>
+<td colspan="3"></td>
+<td colspan="3">1</td>
+<td colspan="6">Мұнай секторы ұйымдарынан түсетін, бюджеттен тыс қорға түсетін түсімдерді қоспағанда, мемлекеттік бюджеттен қаржыландырылатын, сондай-ақ Қазақстан Республикасы Ұлттық Банкінің бюджетінен (шығыстар сметасынан) ұсталатын және қаржыландырылатын мемлекеттік мекемелер салатын айыппұлдар, өсімпұлдар, санкциялар, өндіріп алулар</td>
 <td>1 894</td>
 </tr>
 <tr>
 <td></td>
-<td>06</td>
-<td></td>
-<td>Басқа да салықтық емес түсімдер</td>
-<td>62 147</td>
+<td colspan="3">06</td>
+<td colspan="3"></td>
+<td colspan="6">Басқа да салықтық емес түсімдер</td>
+<td>79 453</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>1</td>
-<td>Басқа да салықтық емес түсімдер</td>
-<td>62 147</td>
+<td colspan="3"></td>
+<td colspan="3">1</td>
+<td colspan="6">Басқа да салықтық емес түсімдер</td>
+<td>79 453</td>
 </tr>
 <tr>
 <td>3</td>
-<td></td>
-<td></td>
-<td>Негiзгi капиталды сатудан түсетiн түсiмдер</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
+<td colspan="6">Негiзгi капиталды сатудан түсетiн түсiмдер</td>
 <td>1 684 427</td>
 </tr>
 <tr>
 <td></td>
-<td>01</td>
-<td></td>
-<td>Мемлекеттiк мекемелерге бекiтiлген мемлекеттiк мүлiктi сату</td>
+<td colspan="3">01</td>
+<td colspan="3"></td>
+<td colspan="6">Мемлекеттiк мекемелерге бекiтiлген мемлекеттiк мүлiктi сату</td>
 <td>1 623 783</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>1</td>
-<td>Мемлекеттiк мекемелерге бекiтiлген мемлекеттiк мүлiктi сату</td>
+<td colspan="3"></td>
+<td colspan="3">1</td>
+<td colspan="6">Мемлекеттiк мекемелерге бекiтiлген мемлекеттiк мүлiктi сату</td>
 <td>1 623 783</td>
 </tr>
 <tr>
 <td></td>
-<td>03</td>
-<td></td>
-<td>Жерді және материалдық емес активтерді сату</td>
+<td colspan="3">03</td>
+<td colspan="3"></td>
+<td colspan="6">Жерді және материалдық емес активтерді сату</td>
 <td>60 644</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>1</td>
-<td>Жерді сату</td>
+<td colspan="3"></td>
+<td colspan="3">1</td>
+<td colspan="6">Жерді сату</td>
 <td>60 644</td>
 </tr>
 <tr>
 <td>5</td>
-<td></td>
-<td></td>
-<td>Трансферттердің түсімдері</td>
-<td>4 343 890</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
+<td colspan="6">Трансферттердің түсімдері</td>
+<td>4 381 114</td>
 </tr>
 <tr>
 <td></td>
-<td>01</td>
-<td></td>
-<td>Төмен тұрған мемлекеттiк басқару органдарынан трансферттер</td>
-<td>505 793</td>
+<td colspan="3">01</td>
+<td colspan="3"></td>
+<td colspan="6">Төмен тұрған мемлекеттiк басқару органдарынан трансферттер</td>
+<td>508 675</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>3</td>
-<td>Аудандық маңызы бар қалалардың, ауылдардың, кенттердің, ауылдық округтардың бюджеттерінен трансферттер</td>
-<td>505 793</td>
+<td colspan="3"></td>
+<td colspan="3">3</td>
+<td colspan="6">Аудандық маңызы бар қалалардың, ауылдардың, кенттердің, ауылдық округтардың бюджеттерінен трансферттер</td>
+<td>580 675</td>
 </tr>
 <tr>
 <td></td>
-<td>02</td>
-<td></td>
-<td>Мемлекеттiк басқарудың жоғары тұрған органдарынан түсетiн трансферттер</td>
-<td>3 838 097</td>
+<td colspan="3">02</td>
+<td colspan="3"></td>
+<td colspan="6">Мемлекеттiк басқарудың жоғары тұрған органдарынан түсетiн трансферттер</td>
+<td>3 872 439</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>2</td>
-<td>Облыстық бюджеттен түсетiн трансферттер</td>
-<td>3 838 097</td>
+<td colspan="3"></td>
+<td colspan="3">2</td>
+<td colspan="6">Облыстық бюджеттен түсетiн трансферттер</td>
+<td>3 872 439</td>
 </tr>
-</table>
-
-<table>
 <tr>
-<td colspan="10">Функционалдық топ</td>
+<td colspan="13">Функционалдық топ</td>
 <td></td>
 </tr>
 <tr>
-<td colspan="10">Кішіфункция</td>
+<td colspan="13">Кішіфункция</td>
 <td></td>
 </tr>
 <tr>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="6">Бюджеттік бағдарламалардың әкімшісі</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
+<td colspan="7">Бюджеттік бағдарламалардың әкімшісі</td>
 <td>Сомасы</td>
 </tr>
 <tr>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="4">Бағдарлама</td>
 <td>(мың теңге)</td>
 </tr>
 <tr>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="2">Атауы</td>
 <td></td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">ІІ. Шығындар</td>
-<td>8 094 035</td>
+<td>8 148 565</td>
 </tr>
 <tr>
-<td>01</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="2">01</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Жалпы сипаттағы мемлекеттiк көрсетілетін қызметтер</td>
-<td>1 322 478</td>
+<td>1 362 654</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">1</td>
 <td colspan="2"></td>
+<td colspan="3">1</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Мемлекеттiк басқарудың жалпы функцияларын орындайтын өкiлдi, атқарушы және басқа органдар</td>
-<td>506 704</td>
+<td>537 801</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">112</td>
+<td colspan="3"></td>
+<td colspan="3">112</td>
 <td colspan="2"></td>
 <td colspan="3">Аудан (облыстық маңызы бар қала) мәслихатының аппараты</td>
-<td>57 181</td>
+<td>58 935</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">001</td>
 <td colspan="3">Аудан (облыстық маңызы бар қала) мәслихатының қызметін қамтамасыз ету жөніндегі қызметтер</td>
-<td>57 055</td>
+<td>58 809</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">003</td>
 <td colspan="3">Мемлекеттік органның күрделі шығыстары</td>
 <td>126</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">122</td>
+<td colspan="3"></td>
+<td colspan="3">122</td>
 <td colspan="2"></td>
 <td colspan="3">Аудан (облыстық маңызы бар қала) әкімінің аппараты</td>
-<td>449 523</td>
+<td>478 866</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">001</td>
 <td colspan="3">Аудан (облыстық маңызы бар қала) әкімінің қызметін қамтамасыз ету жөніндегі қызметтер</td>
-<td>334 895</td>
+<td>361 106</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">003</td>
 <td colspan="3">Мемлекеттік органның күрделі шығыстары</td>
 <td>1 628</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">113</td>
 <td colspan="3">Төмен тұрған бюджеттерге берілетін нысаналы ағымдағы трансферттер</td>
-<td>113 000</td>
+<td>116 132</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">2</td>
 <td colspan="2"></td>
+<td colspan="3">2</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Қаржылық қызмет</td>
-<td>6 230</td>
+<td>5 760</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">459</td>
+<td colspan="3"></td>
+<td colspan="3">459</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) экономика және қаржы бөлімі</td>
-<td>6 230</td>
+<td>5 760</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">003</td>
 <td colspan="3">Салық салу мақсатында мүлікті бағалауды жүргізу</td>
 <td>1 429</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">010</td>
 <td colspan="3">Жекешелендіру, коммуналдық меншікті басқару, жекешелендіруден кейінгі қызмет және осыған байланысты дауларды реттеу</td>
-<td>4 801</td>
+<td>4 331</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">9</td>
 <td colspan="2"></td>
+<td colspan="3">9</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Жалпы сипаттағы өзге де мемлекеттiк қызметтер</td>
-<td>809 544</td>
+<td>819 093</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">459</td>
+<td colspan="3"></td>
+<td colspan="3">459</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) экономика және қаржы бөлімі</td>
-<td>57 279</td>
+<td>62 889</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">001</td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) экономикалық саясаттын қалыптастыру мен дамыту, мемлекеттік жоспарлау, бюджеттік атқару және коммуналдық меншігін басқару саласындағы мемлекеттік саясатты іске асыру жөніндегі қызметтер</td>
-<td>56 981</td>
+<td>62 591</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">015</td>
 <td colspan="3">Мемлекеттік органның күрделі шығыстары</td>
 <td>298</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">482</td>
+<td colspan="3"></td>
+<td colspan="3">482</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) кәсіпкерлік және туризм бөлімі</td>
-<td>32 244</td>
+<td>33 188</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">001</td>
 <td colspan="3">
 Жергілікті деңгейде кәсіпкерлікті және туризмді дамыту саласындағы мемлекеттік саясатты іске
 асыру жөніндегі қызметтер
 </td>
-<td>31 244</td>
+<td>32 188</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">003</td>
 <td colspan="3">Мемлекеттік органның күрделі шығыстары</td>
 <td>1000</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">492</td>
+<td colspan="3"></td>
+<td colspan="3">492</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) тұрғын үй-коммуналдық шаруашылығы, жолаушылар көлігі, автомобиль жолдары және тұрғын үй инспекциясы бөлімі</td>
-<td>720 021</td>
+<td>723 016</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">001</td>
 <td colspan="3">Жергілікті деңгейде тұрғын үй-коммуналдық шаруашылық, жолаушылар көлігі, автомобиль жолдары және тұрғын үй инспекциясы саласындағы мемлекеттік саясатты іске асыру жөніндегі қызметтер</td>
-<td>45 313</td>
+<td>49 313</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">013</td>
 <td colspan="3">Мемлекеттік органның күрделі шығыстары</td>
 <td>381</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">113</td>
 <td colspan="3">Төмен тұрған бюджеттерге берілетін нысаналы ағымдағы трансферттер</td>
-<td>674 327</td>
+<td>673 322</td>
 </tr>
 <tr>
-<td>02</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="2">02</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Қорғаныс</td>
-<td>127 787</td>
+<td>127 892</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">1</td>
 <td colspan="2"></td>
+<td colspan="3">1</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Әскери мұқтаждар</td>
-<td>38 416</td>
+<td>38 521</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">122</td>
+<td colspan="3"></td>
+<td colspan="3">122</td>
 <td colspan="2"></td>
 <td colspan="3">Аудан (облыстық маңызы бар қала) әкімінің аппараты</td>
-<td>38 416</td>
+<td>38 521</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">005</td>
 <td colspan="3">Жалпыға бірдей әскери міндетті атқару шеңберіндегі іс-шаралар</td>
-<td>38 416</td>
+<td>38 521</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">2</td>
 <td colspan="2"></td>
+<td colspan="3">2</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Төтенше жағдайлар жөнiндегi жұмыстарды ұйымдастыру</td>
 <td>89 371</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">122</td>
+<td colspan="3"></td>
+<td colspan="3">122</td>
 <td colspan="2"></td>
 <td colspan="3">Аудан (облыстық маңызы бар қала) әкімінің аппараты</td>
 <td>89 371</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">007</td>
 <td colspan="3">Аудандық (қалалық) ауқымдағы дала өрттерінің, сондай-ақ мемлекеттік өртке қарсы қызмет органдары құрылмаған елдi мекендерде өрттердің алдын алу және оларды сөндіру жөніндегі іс-шаралар</td>
 <td>89 371</td>
 </tr>
 <tr>
-<td>03</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="2">03</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Қоғамдық тәртіп, қауіпсіздік, құқықтық, сот, қылмыстық-атқару қызметі</td>
 <td>10 192</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">9</td>
 <td colspan="2"></td>
+<td colspan="3">9</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Қоғамдық тәртіп және қауіпсіздік саласындағы басқа да қызметтер</td>
 <td>10 192</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">492</td>
+<td colspan="3"></td>
+<td colspan="3">492</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) тұрғын үй-коммуналдық шаруашылығы, жолаушылар көлігі, автомобиль жолдары және тұрғын үй инспекциясы бөлімі</td>
 <td>10 192</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">021</td>
 <td colspan="3">Елдi мекендерде жол қозғалысы қауiпсiздiгін қамтамасыз ету</td>
 <td>10 192</td>
 </tr>
 <tr>
-<td>06</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="2">06</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Әлеуметтік көмек және әлеуметтік қамсыздандыру</td>
-<td>705 619</td>
+<td>739 247</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">1</td>
 <td colspan="2"></td>
+<td colspan="3">1</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Әлеуметтiк қамсыздандыру</td>
-<td>99 818</td>
+<td>101 878</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">451</td>
+<td colspan="3"></td>
+<td colspan="3">451</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) жұмыспен қамту және әлеуметтік бағдарламалар бөлімі</td>
-<td>99 818</td>
+<td>101 878</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">005</td>
 <td colspan="3">Мемлекеттік атаулы әлеуметтік көмек</td>
-<td>99 818</td>
+<td>101 878</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">2</td>
 <td colspan="2"></td>
+<td colspan="3">2</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Әлеуметтiк көмек</td>
-<td>394 131</td>
+<td>428 934</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">451</td>
+<td colspan="3"></td>
+<td colspan="3">451</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) жұмыспен қамту және әлеуметтік бағдарламалар бөлімі</td>
-<td>394 131</td>
+<td>428 934</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">004</td>
 <td colspan="3">Ауылдық жерлерде тұратын денсаулық сақтау, білім беру, әлеуметтік қамтамасыз ету, мәдениет, спорт және ветеринар мамандарына отын сатып алуға Қазақстан Республикасының заңнамасына сәйкес әлеуметтік көмек көрсету</td>
-<td>41 195</td>
+<td>41 434</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">006</td>
 <td colspan="3">Тұрғын үйге көмек көрсету</td>
-<td>977</td>
+<td>170</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">007</td>
 <td colspan="3">Жергілікті өкілетті органдардың шешімі бойынша мұқтаж азаматтардың жекелеген топтарына әлеуметтік көмек</td>
-<td>36 845</td>
+<td>42 619</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">010</td>
 <td colspan="3">Үйден тәрбиеленіп оқытылатын мүгедектігі бар балаларды материалдық қамтамасыз ету</td>
-<td>3 794</td>
+<td>2 844</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">014</td>
 <td colspan="3">Мұқтаж азаматтарға үйде әлеуметтік көмек көрсету</td>
-<td>123 011</td>
+<td>122 622</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">017</td>
 <td colspan="3">Мүгедектігі бар адамды абилитациялаудың және оңалтудың жеке бағдарламасына сәйкес мұқтаж мүгедектігі бар адамдарды протездік-ортопедиялық көмекпен, сурдотехникалық және тифлотехникалық құралдармен, мiндеттi гигиеналық құралдармен, арнаулы жүріп-тұру құралдарымен қамтамасыз ету, сондай-ақ санаторий-курорттық емдеу,жеке көмекшінің және ымдау тілі маманының қызметтерімен қамтамасыз ету</td>
-<td>188 309</td>
+<td>219 245</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">9</td>
 <td colspan="2"></td>
+<td colspan="3">9</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Әлеуметтiк көмек және әлеуметтiк қамтамасыз ету салаларындағы өзге де қызметтер</td>
-<td>211 670</td>
+<td>208 435</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">451</td>
+<td colspan="3"></td>
+<td colspan="3">451</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) жұмыспен қамту және әлеуметтік бағдарламалар бөлімі</td>
-<td>201 565</td>
+<td>202 676</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">001</td>
 <td colspan="3">Жергілікті деңгейде халық үшін әлеуметтік бағдарламаларды жұмыспен қамтуды қамтамасыз етуді іске асыру саласындағы мемлекеттік саясатты іске асыру жөніндегі қызметтер</td>
-<td>41 587</td>
+<td>43 148</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">011</td>
 <td colspan="3">Жәрдемақыларды және басқа да әлеуметтік төлемдерді есептеу, төлеу мен жеткізу бойынша қызметтерге ақы төлеу</td>
-<td>1 705</td>
+<td>1 255</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">021</td>
 <td colspan="3">Мемлекеттік органның күрделі шығыстары</td>
 <td>120</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">028</td>
 <td colspan="3">Күш көрсету немесе күш көрсету қаупі салдарынан қиын жағдайларға тап болған тәуекелдер тобындағы адамдарға қызметтер</td>
-<td>136 634</td>
+<td>136 687</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">050</td>
 <td colspan="3">Қазақстан Республикасында мүгедектігі бар адамдардың құқықтарын қамтамасыз етуге және өмір сүру сапасын жақсарту</td>
 <td>18 519</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">067</td>
 <td colspan="3">Ведомстволық бағыныстағы мемлекеттік мекемелер мен ұйымдардың күрделі шығыстары</td>
-<td>3 000</td>
+<td>2 947</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">492</td>
+<td colspan="3"></td>
+<td colspan="3">492</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) тұрғын үй-коммуналдық шаруашылығы, жолаушылар көлігі, автомобиль жолдары және тұрғын үй инспекциясы бөлімі</td>
-<td>10 105</td>
+<td>5 759</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">094</td>
 <td colspan="3">Әлеуметтік көмек ретінде тұрғын үй сертификаттарын беру</td>
-<td>10 105</td>
+<td>5 759</td>
 </tr>
 <tr>
-<td>07</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="2">07</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Тұрғын үй-коммуналдық шаруашылық</td>
-<td>3 624 047</td>
+<td>3 623 547</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">1</td>
 <td colspan="2"></td>
+<td colspan="3">1</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Тұрғын үй шаруашылығы</td>
 <td>3 553 516</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">472</td>
+<td colspan="3"></td>
+<td colspan="3">472</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) құрылыс, сәулет және қала құрылысы бөлімі</td>
 <td>3 418 349</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">003</td>
 <td colspan="3">Коммуналдық тұрғын үй қорының тұрғын үйін жобалау және (немесе) салу, реконструкциялау</td>
 <td>1 668 108</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">004</td>
 <td colspan="3">Инженерлік коммуникациялық инфрақұрылымды жобалау, дамыту және (немесе) жайластыру</td>
 <td>232 921</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">098</td>
 <td colspan="3">Коммуналдық тұрғын үй қорының тұрғын үйлерін сатып алу</td>
 <td>1 517 320</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">492</td>
+<td colspan="3"></td>
+<td colspan="3">492</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) тұрғын үй-коммуналдық шаруашылығы, жолаушылар көлігі, автомобиль жолдары және тұрғын үй инспекциясы бөлімі</td>
 <td>135 167</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">003</td>
 <td colspan="3">Мемлекеттік тұрғын үй қорын сақтауды үйымдастыру</td>
 <td>135 167</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">2</td>
 <td colspan="2"></td>
+<td colspan="3">2</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Коммуналдық шаруашылық</td>
 <td>57 681</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">492</td>
+<td colspan="3"></td>
+<td colspan="3">492</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) тұрғын үй-коммуналдық шаруашылығы, жолаушылар көлігі, автомобиль жолдары және тұрғын үй инспекциясы бөлімі</td>
 <td>57 681</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">012</td>
 <td colspan="3">Сумен жабдықтау және су бұру жүйесінің жұмыс істеуі</td>
 <td>57 681</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">3</td>
 <td colspan="2"></td>
+<td colspan="3">3</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Елді-мекендерді көркейту</td>
-<td>12 850</td>
+<td>12 350</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">492</td>
+<td colspan="3"></td>
+<td colspan="3">492</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) тұрғын үй-коммуналдық шаруашылығы, жолаушылар көлігі, автомобиль жолдары және тұрғын үй инспекциясы бөлімі</td>
-<td>12 850</td>
+<td>12 350</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">016</td>
 <td colspan="3">Елдi мекендердiң санитариясын қамтамасыз ету</td>
 <td>4 900</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">018</td>
 <td colspan="3">Елдi мекендердi абаттандыру және көгалдандыру</td>
-<td>7 950</td>
+<td>7 450</td>
 </tr>
 <tr>
-<td>08</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="2">08</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Мәдениет, спорт, туризм және ақпараттық кеңістік</td>
-<td>727 993</td>
+<td>728 292</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">1</td>
 <td colspan="2"></td>
+<td colspan="3">1</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Мәдениет саласындағы қызмет</td>
 <td>503 543</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">819</td>
+<td colspan="3"></td>
+<td colspan="3">819</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) ішкі саясат, мәдениет, тілдерді дамыту және спорт бөлімі</td>
 <td>503 543</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">009</td>
 <td colspan="3">Мәдени - демалыс жұмысын қолдау</td>
 <td>503 543</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">2</td>
 <td colspan="2"></td>
+<td colspan="3">2</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Спорт</td>
 <td>16 398</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">819</td>
+<td colspan="3"></td>
+<td colspan="3">819</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) ішкі саясат, мәдениет, тілдерді дамыту және спорт бөлімі</td>
 <td>16 398</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">014</td>
 <td colspan="3">Аудандық (облыстық маңызы бар қалалық) деңгейде спорттық жарыстар өткiзу</td>
 <td>4 683</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">015</td>
 <td colspan="3">Әртүрлi спорт түрлерi бойынша аудан (облыстық маңызы бар қала) құрама командаларының мүшелерiн дайындау және олардың облыстық спорт жарыстарына қатысуы</td>
 <td>11 715</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">3</td>
 <td colspan="2"></td>
+<td colspan="3">3</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Ақпараттық кеңiстiк</td>
 <td>120 402</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">819</td>
+<td colspan="3"></td>
+<td colspan="3">819</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) ішкі саясат, мәдениет, тілдерді дамыту және спорт бөлімі</td>
 <td>120 402</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">005</td>
 <td colspan="3">Мемлекеттік ақпараттық саясат жүргізу жөніндегі қызметтер</td>
 <td>17 037</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">007</td>
 <td colspan="3">Аудандық (қалалық) кітапханалардың жұмыс істеуі</td>
 <td>101 965</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">008</td>
 <td colspan="3">Мемлекеттік тілді және Қазақстан халқының басқа да тілдерін дамыту</td>
 <td>1 400</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">9</td>
 <td colspan="2"></td>
+<td colspan="3">9</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Мәдениет, спорт, туризм және ақпараттық кеңістікті ұйымдастыру жөніндегі өзге де қызметтер</td>
-<td>87 650</td>
+<td>87 949</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">819</td>
+<td colspan="3"></td>
+<td colspan="3">819</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) ішкі саясат, мәдениет, тілдерді дамыту және спорт бөлімі</td>
-<td>87 650</td>
+<td>87 949</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">001</td>
 <td colspan="3">Ақпаратты, мемлекеттілікті нығайту және азаматтардың әлеуметтік сенімділігін қалыптастыру саласында жергілікті деңгейде мемлекеттік саясатты іске асыру жөніндегі қызметтер</td>
 <td>56 381</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">003</td>
 <td colspan="3">Мемлекеттік органның күрделі шығыстары</td>
 <td>599</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">032</td>
 <td colspan="3">Ведомстволық бағыныстағы мемлекеттік мекемелер мен ұйымдардың күрделі шығыстары</td>
-<td>30 670</td>
+<td>30 969</td>
 </tr>
 <tr>
-<td>10</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="2">10</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Ауыл, су, орман, балық шаруашылығы, ерекше қорғалатын табиғи аумақтар, қоршаған ортаны және жануарлар дүниесін қорғау, жер қатынастары</td>
-<td>166 493</td>
+<td>165 290</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">1</td>
 <td colspan="2"></td>
+<td colspan="3">1</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Ауыл шаруашылығы</td>
-<td>99 249</td>
+<td>98 046</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">477</td>
+<td colspan="3"></td>
+<td colspan="3">477</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) ауыл шаруашылығы мен жер қатынастары бөлімі</td>
-<td>99 249</td>
+<td>98 046</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">001</td>
 <td colspan="3">Жергілікті деңгейде ауыл шаруашылығы және жер қатынастары саласындағы мемлекеттік саясатты іске асыру жөніндегі қызметтер</td>
-<td>74 149</td>
+<td>72 946</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">003</td>
 <td colspan="3">Мемлекеттік органның күрделі шығыстары</td>
 <td>25 100</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">9</td>
 <td colspan="2"></td>
+<td colspan="3">9</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Ауыл, су, орман, балық шаруашылығы, қоршаған ортаны қорғау және жер қатынастары саласындағы басқа да қызметтер</td>
 <td>67 244</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">459</td>
+<td colspan="3"></td>
+<td colspan="3">459</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) экономика және қаржы бөлімі</td>
 <td>67 244</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">099</td>
 <td colspan="3">Мамандарға әлеуметтік қолдау көрсету жөніндегі шараларды іске асыру</td>
 <td>67 244</td>
 </tr>
 <tr>
-<td>11</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="2">11</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Өнеркәсіп, сәулет, қала құрылысы және құрылыс қызметі</td>
 <td>43 185</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">2</td>
 <td colspan="2"></td>
+<td colspan="3">2</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Сәулет, қала құрылысы және құрылыс қызметі</td>
 <td>43 185</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">472</td>
+<td colspan="3"></td>
+<td colspan="3">472</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) құрылыс, сәулет және қала құрылысы бөлімі</td>
 <td>43 185</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">001</td>
 <td colspan="3">Жергілікті деңгейде құрылыс, сәулет және қала құрылысы саласындағы мемлекеттік саясатты іске асыру жөніндегі қызметтер</td>
 <td>42 585</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">015</td>
 <td colspan="3">Мемлекеттік органның күрделі шығыстары</td>
 <td>600</td>
 </tr>
 <tr>
-<td>12</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="2">12</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Көлік және коммуникация</td>
 <td>315 785</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">1</td>
 <td colspan="2"></td>
+<td colspan="3">1</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Автомобиль көлігі</td>
 <td>315 785</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">492</td>
+<td colspan="3"></td>
+<td colspan="3">492</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) тұрғын үй-коммуналдық шаруашылығы, жолаушылар көлігі, автомобиль жолдары және тұрғын үй инспекциясы бөлімі</td>
 <td>315 785</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">045</td>
 <td colspan="3">Аудандық маңызы бар автомобиль жолдарын және елді-мекендердің көшелерін күрделі және орташа жөндеу</td>
 <td>315 785</td>
 </tr>
 <tr>
-<td>13</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="3">Басқалар</td>
-<td>187 975</td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">9</td>
-<td colspan="2"></td>
+<td colspan="2">13</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Басқалар</td>
-<td>187 975</td>
+<td>170 000</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">459</td>
+<td colspan="3">9</td>
+<td colspan="3"></td>
 <td colspan="2"></td>
-<td colspan="3">Ауданның (облыстық маңызы бар қаланың) экономика және қаржы бөлімі</td>
-<td>17 975</td>
+<td colspan="3">Басқалар</td>
+<td>170 000</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2">012</td>
-<td colspan="3">Ауданның (облыстық маңызы бар қаланың) жергілікті атқарушы органының резерві</td>
-<td>17 975</td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2"></td>
-<td colspan="2">492</td>
+<td colspan="3"></td>
+<td colspan="3">492</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) тұрғын үй-коммуналдық шаруашылығы, жолаушылар көлігі, автомобиль жолдары және тұрғын үй инспекциясы бөлімі</td>
 <td>170 000</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">079</td>
 <td colspan="3">&quot;Ауыл-Ел бесігі&quot; жобасы шеңберінде ауылдық елді мекендердегі әлеуметтік және инженерлік инфрақұрылымдарды дамыту</td>
 <td>170 000</td>
 </tr>
 <tr>
-<td>14</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="3">Борышқа қызмет көрсету</td>
-<td>548 451</td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
+<td colspan="2">14</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Борышқа қызмет көрсету</td>
 <td>548 451</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">459</td>
+<td colspan="3">1</td>
+<td colspan="3"></td>
+<td colspan="2"></td>
+<td colspan="3">Борышқа қызмет көрсету</td>
+<td>548 451</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3">459</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) экономика және қаржы бөлімі</td>
 <td>548 451</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">021</td>
 <td colspan="3">Жергілікті атқарушы органдардың облыстық бюджеттен қарыздар бойынша сыйақылар мен өзге де төлемдерді төлеу бойынша борышына қызмет көрсету</td>
 <td>548 451</td>
 </tr>
 <tr>
-<td>15</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="2"></td>
-<td colspan="3">Трансферттер</td>
-<td>314 030</td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">1</td>
-<td colspan="2"></td>
+<td colspan="2">15</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="3">Трансферттер</td>
 <td>314 030</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">459</td>
+<td colspan="3">1</td>
+<td colspan="3"></td>
+<td colspan="2"></td>
+<td colspan="3">Трансферттер</td>
+<td>314 030</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3">459</td>
 <td colspan="2"></td>
 <td colspan="3">Ауданның (облыстық маңызы бар қаланың) экономика және қаржы бөлімі</td>
 <td>314 030</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">006</td>
 <td colspan="3">
 Пайдаланылмаған (толық пайдаланылмаған) нысаналы
@@ -1421,9 +1395,9 @@
 <td>2 071</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">024</td>
 <td colspan="3">
 Заңнаманы өзгертуге байланысты жоғары тұрған
@@ -1432,304 +1406,298 @@
 <td>12 513</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="2">038</td>
 <td colspan="3">Субвенциялар</td>
 <td>299 446</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="4"></td>
 <td>ІІІ.Таза бюджеттік кредит беру</td>
-<td>301 585</td>
+<td>295 138</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="4"></td>
 <td>Бюджеттік кредиттер</td>
-<td>434 622</td>
+<td>428 175</td>
 </tr>
 <tr>
-<td>10</td>
-<td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="2">10</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="4"></td>
 <td>Ауыл, су, орман, балық шаруашылығы, ерекше қорғалатын табиғи аумақтар, қоршаған ортаны және жануарлар дүниесін қорғау, жер қатынастары</td>
-<td>434 622</td>
+<td>428 175</td>
 </tr>
 <tr>
-<td></td>
-<td colspan="2">9</td>
 <td colspan="2"></td>
+<td colspan="3">9</td>
+<td colspan="3"></td>
 <td colspan="4"></td>
 <td>Ауыл, су, орман, балық шаруашылығы, қоршаған ортаны қорғау және жер қатынастары саласындағы басқа да қызметтер</td>
-<td>434 622</td>
+<td>428 175</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2">459</td>
+<td colspan="3"></td>
+<td colspan="3">459</td>
 <td colspan="4"></td>
 <td>Ауданның (облыстық маңызы бар қаланың) экономика және қаржы бөлімі</td>
-<td>434 622</td>
+<td>428 175</td>
 </tr>
 <tr>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="3"></td>
+<td colspan="3"></td>
 <td colspan="4">018</td>
 <td>Мамандарды әлеуметтік қолдау шараларын іске асыру үшін бюджеттік кредиттер</td>
-<td>434 622</td>
+<td>428 175</td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td colspan="6">Санаты</td>
-<td colspan="2"></td>
+<td colspan="8">Санаты</td>
+<td colspan="4"></td>
 <td>Сомасы</td>
 </tr>
 <tr>
 <td></td>
-<td colspan="5">Сыныбы</td>
-<td colspan="2">Атауы</td>
+<td colspan="7">Сыныбы</td>
+<td colspan="4">Атауы</td>
 <td>(мың тенге)</td>
 </tr>
 <tr>
 <td></td>
-<td colspan="3"></td>
-<td colspan="4">Кіші сыныбы</td>
+<td colspan="5"></td>
+<td colspan="6">Кіші сыныбы</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
-<td colspan="3"></td>
+<td colspan="5"></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
+<td colspan="4"></td>
 <td></td>
 </tr>
 <tr>
 <td>6</td>
-<td colspan="3"></td>
+<td colspan="5"></td>
 <td colspan="2"></td>
-<td colspan="2">Бюджеттік кредиттерді өтеу</td>
+<td colspan="4">Бюджеттік кредиттерді өтеу</td>
 <td>133 037</td>
 </tr>
 <tr>
 <td></td>
-<td colspan="3">01</td>
+<td colspan="5">01</td>
 <td colspan="2"></td>
-<td colspan="2">Бюджеттік кредиттерді өтеу</td>
+<td colspan="4">Бюджеттік кредиттерді өтеу</td>
 <td>133 037</td>
 </tr>
 <tr>
 <td></td>
-<td colspan="3"></td>
+<td colspan="5"></td>
 <td colspan="2">1</td>
-<td colspan="2">Мемлекеттік бюджеттен берілген бюджеттік кредиттерді өтеу</td>
+<td colspan="4">Мемлекеттік бюджеттен берілген бюджеттік кредиттерді өтеу</td>
 <td>133 037</td>
 </tr>
-</table>
-
-<table>
 <tr>
-<td colspan="8">Функционалдық топ</td>
+<td colspan="13"></td>
+</tr>
+<tr>
+<td colspan="12">Функционалдық топ</td>
 <td></td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="6">Кіші функция</td>
+<td colspan="10">Кіші функция</td>
 <td></td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
-<td colspan="5">Бюджеттік бағдарламалардың әкімшісі</td>
+<td colspan="2"></td>
+<td colspan="8">Бюджеттік бағдарламалардың әкімшісі</td>
 <td>Сомасы</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
 <td colspan="2"></td>
-<td colspan="3">Бағдарлама</td>
+<td colspan="3"></td>
+<td colspan="5">Бағдарлама</td>
 <td>(мың теңге)</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
-<td>Атауы</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
+<td colspan="2">Атауы</td>
 <td></td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
-<td>IV. Қаржы активтерімен операциялар бойынша сальдо</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
+<td colspan="2">IV. Қаржы активтерімен операциялар бойынша сальдо</td>
 <td>0</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
 <td colspan="2"></td>
-<td colspan="2"></td>
-<td>Қаржы активтерін сатып алу</td>
+<td colspan="3"></td>
+<td colspan="3"></td>
+<td colspan="2">Қаржы активтерін сатып алу</td>
 <td>0</td>
 </tr>
-</table>
-
-<table>
 <tr>
-<td colspan="3">Санаты</td>
-<td></td>
+<td colspan="8">Санаты</td>
+<td colspan="4"></td>
 <td>Сомасы</td>
 </tr>
 <tr>
 <td></td>
-<td colspan="2">Сыныбы</td>
-<td>Атауы</td>
+<td colspan="7">Сыныбы</td>
+<td colspan="4">Атауы</td>
 <td>(мың тенге)</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td colspan="2">Кіші сыныбы</td>
+<td colspan="5"></td>
+<td colspan="6">Кіші сыныбы</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td></td>
-<td>V. Бюджет тапшылығы (профициті)</td>
-<td>- 750 254</td>
+<td colspan="5"></td>
+<td colspan="2"></td>
+<td colspan="4">V. Бюджет тапшылығы (профициті)</td>
+<td>- 743 807</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td></td>
-<td>VI. Бюджет тапшылығын қаржыландыру (профицитін пайдалану)</td>
-<td>750 254</td>
+<td colspan="5"></td>
+<td colspan="2"></td>
+<td colspan="4">VI. Бюджет тапшылығын қаржыландыру (профицитін пайдалану)</td>
+<td>743 807</td>
 </tr>
 <tr>
 <td>8</td>
-<td></td>
-<td></td>
-<td>Қарыздар түсімдері</td>
-<td>2 272 749</td>
+<td colspan="5"></td>
+<td colspan="2"></td>
+<td colspan="4">Қарыздар түсімдері</td>
+<td>2 266 302</td>
 </tr>
 <tr>
 <td></td>
-<td>01</td>
-<td></td>
-<td>Мемлекеттік ішкі қарыздар</td>
-<td>2 272 749</td>
+<td colspan="5">01</td>
+<td colspan="2"></td>
+<td colspan="4">Мемлекеттік ішкі қарыздар</td>
+<td>2 266 302</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>2</td>
-<td>Қарыз алу келісім шарттары</td>
-<td>2 272 749</td>
+<td colspan="5"></td>
+<td colspan="2">2</td>
+<td colspan="4">Қарыз алу келісім шарттары</td>
+<td>2 266 302</td>
 </tr>
 <tr>
 <td>9</td>
-<td></td>
-<td></td>
-<td>Бюджет қаражатының пайдаланылатын қалдықтары</td>
+<td colspan="5"></td>
+<td colspan="2"></td>
+<td colspan="4">Бюджет қаражатының пайдаланылатын қалдықтары</td>
 <td>224 870</td>
 </tr>
 <tr>
 <td></td>
-<td>01</td>
-<td></td>
-<td>Бюджет қаражаты қалдықтары</td>
+<td colspan="5">01</td>
+<td colspan="2"></td>
+<td colspan="4">Бюджет қаражаты қалдықтары</td>
 <td>224 870</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-<td>1</td>
-<td>Бюджет қаражатының бос қалдықтары</td>
+<td colspan="5"></td>
+<td colspan="2">1</td>
+<td colspan="4">Бюджет қаражатының бос қалдықтары</td>
 <td>224 870</td>
 </tr>
-</table>
-
-<table>
 <tr>
-<td colspan="5">Функционалдық топ</td>
+<td colspan="12">Функционалдық топ</td>
 <td></td>
 </tr>
 <tr>
-<td></td>
-<td colspan="4">Кіші функция</td>
+<td colspan="3"></td>
+<td colspan="9">Кіші функция</td>
 <td></td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td colspan="3">Бюджеттік бағдарламалардың әкімшісі</td>
+<td colspan="3"></td>
+<td colspan="2"></td>
+<td colspan="7">Бюджеттік бағдарламалардың әкімшісі</td>
 <td>Сомасы</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td colspan="2">Бағдарлама</td>
+<td colspan="3"></td>
+<td colspan="2"></td>
+<td colspan="4"></td>
+<td colspan="3">Бағдарлама</td>
 <td>(мың теңге)</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="3"></td>
+<td colspan="2"></td>
+<td colspan="4"></td>
+<td colspan="2"></td>
 <td>Атауы</td>
 <td></td>
 </tr>
 <tr>
-<td>16</td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="3">16</td>
+<td colspan="2"></td>
+<td colspan="4"></td>
+<td colspan="2"></td>
 <td>Қарыздарды өтеу</td>
 <td>1 747 365</td>
 </tr>
 <tr>
-<td></td>
-<td>1</td>
-<td></td>
-<td></td>
+<td colspan="3"></td>
+<td colspan="2">1</td>
+<td colspan="4"></td>
+<td colspan="2"></td>
 <td>Қарыздарды өтеу</td>
 <td>1 747 365</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td>459</td>
-<td></td>
+<td colspan="3"></td>
+<td colspan="2"></td>
+<td colspan="4">459</td>
+<td colspan="2"></td>
 <td>Ауданның (облыстық маңызы бар қаланың) экономика және қаржы бөлімі</td>
 <td>1 747 365</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td>005</td>
+<td colspan="3"></td>
+<td colspan="2"></td>
+<td colspan="4"></td>
+<td colspan="2">005</td>
 <td>Жергілікті атқарушы органның жоғары тұрған бюджет алдындағы борышын өтеу</td>
 <td>1 746 632</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td>022</td>
+<td colspan="3"></td>
+<td colspan="2"></td>
+<td colspan="4"></td>
+<td colspan="2">022</td>
 <td>Жергілікті бюджеттен бөлінген пайдаланылмаған бюджеттік кредиттерді қайтару</td>
 <td>733</td>
 </tr>
